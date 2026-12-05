@@ -49,8 +49,22 @@
     "url": "https://burundi-agnews.org/africa-13-july-2010-little-challenge-as-tanzania-leader-seeks-new-term/"
   },
   {
-    "country": "Lesotho",
-    "query": "Lesotho fuel prices",
+    "country": "Eritrea",
+    "query": "Eritrea fuel price",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "Op - Ed : How the Hormuz Shutdown Shock Hit Africa Economy",
+    "url": "https://maritime-executive.com/editorials/op-ed-how-africa-can-absorb-the-next-hormuz-style-shock"
+  },
+  {
+    "country": "Eritrea",
+    "query": "Eritrea fuel price",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "BURUNDI - AFRICA / INTERNATIONAL : 04 MAI 2010 [ Bashir Slate Carries Sudan , Angering The West ] ",
+    "url": "https://burundi-agnews.org/burundi-africa-international-04-mai-2010-bashir-slate-carries-sudan-angering-the-west/"
+  },
+  {
+    "country": "Eritrea",
+    "query": "Eritrea fuel price",
     "reason": "no fuel-price keyword in title/summary",
     "title": "Africa : 13 july 2010 [ Little challenge as Tanzania leader seeks new term ] ",
     "url": "https://burundi-agnews.org/africa-13-july-2010-little-challenge-as-tanzania-leader-seeks-new-term/"
@@ -117,5 +131,89 @@
     "reason": "no fuel-price keyword in title/summary",
     "title": "Hunger crisis : UN warns of worsening conditions in 16 countries - Shafaqna English",
     "url": "https://en.shafaqna.com/495418/hunger-crisis-un-warns/"
+  },
+  {
+    "country": "South Sudan",
+    "query": "South Sudan fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "ΟΗΕ : Εναντίον του κινδύνου λιμού στο Κέρας της Αφρικής , προειδοποιεί ο Γκουτέρες",
+    "url": "https://www.in.gr/2026/12/03/world/oie-enantion-tou-kindynou-limou-sto-keras-tis-afrikis-proeidopoiei-o-gkouteres/"
+  },
+  {
+    "country": "South Sudan",
+    "query": "South Sudan fuel prices",
+    "reason": "low-value broad domain: oilprice.com",
+    "title": "El Niño Is Spoiling the Party for Natural Gas Bulls",
+    "url": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html"
+  },
+  {
+    "country": "South Sudan",
+    "query": "South Sudan fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "Bangladesh faces South Asia highest food insecurity risk : World Bank",
+    "url": "https://bdnews24.com/bangladesh/5xfjmib4ef"
+  },
+  {
+    "country": "South Sudan",
+    "query": "South Sudan fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "UN warns of worsening hunger across 16 nations - News Today",
+    "url": "https://newstodaynet.com/2026/11/28/un-warns-of-worsening-hunger-across-16-nations/"
+  },
+  {
+    "country": "South Sudan",
+    "query": "South Sudan fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "UN warns hunger worsening in Mideast | The Arkansas Democrat - Gazette",
+    "url": "https://www.arkansasonline.com/news/2026/nov/28/un-warns-hunger-worsening-in-mideast/"
+  },
+  {
+    "country": "South Sudan",
+    "query": "South Sudan fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "Hunger crisis : UN warns of worsening conditions in 16 countries - Shafaqna English",
+    "url": "https://en.shafaqna.com/495418/hunger-crisis-un-warns/"
+  },
+  {
+    "country": "Sudan",
+    "query": "Sudan fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "인도  빅스텝 … 물가 6 % 뚫리자 금리 예상 2배 올렸다",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=03263606645675240&mediaCodeNo=257"
+  },
+  {
+    "country": "Sudan",
+    "query": "Sudan fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "ΟΗΕ : Εναντίον του κινδύνου λιμού στο Κέρας της Αφρικής , προειδοποιεί ο Γκουτέρες",
+    "url": "https://www.in.gr/2026/12/03/world/oie-enantion-tou-kindynou-limou-sto-keras-tis-afrikis-proeidopoiei-o-gkouteres/"
+  },
+  {
+    "country": "Sudan",
+    "query": "Sudan fuel prices",
+    "reason": "low-value broad domain: oilprice.com",
+    "title": "El Niño Is Spoiling the Party for Natural Gas Bulls",
+    "url": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html"
+  },
+  {
+    "country": "Sudan",
+    "query": "Sudan fuel prices",
+    "reason": "low-value broad domain: orissapost.com",
+    "title": "Reimagining food innovation - OrissaPOST",
+    "url": "https://www.orissapost.com/reimagining-food-innovation/"
+  },
+  {
+    "country": "Sudan",
+    "query": "Sudan fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "Bangladesh faces South Asia highest food insecurity risk : World Bank",
+    "url": "https://bdnews24.com/bangladesh/5xfjmib4ef"
+  },
+  {
+    "country": "Sudan",
+    "query": "Sudan fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "Op - Ed : How the Hormuz Shutdown Shock Hit Africa Economy",
+    "url": "https://maritime-executive.com/editorials/op-ed-how-africa-can-absorb-the-next-hormuz-style-shock"
   }
 ]
