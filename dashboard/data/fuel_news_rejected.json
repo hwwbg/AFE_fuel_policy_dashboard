@@ -21,20 +21,6 @@
     "url": "https://burundi-agnews.org/burundi-africa-international-04-mai-2010-bashir-slate-carries-sudan-angering-the-west/"
   },
   {
-    "country": "Burundi",
-    "query": "Burundi fuel price",
-    "reason": "no fuel-price keyword in title/summary",
-    "title": "Message du président de la République sur l  état de la Nation devant le Parlement réuni en Congrès , le 28 novembre 2026 | adiac - congo . com : toute lactualité du Bassin du Congo",
-    "url": "https://www.adiac-congo.com/content/message-du-president-de-la-republique-sur-letat-de-la-nation-devant-le-parlement-reuni-en-0"
-  },
-  {
-    "country": "Burundi",
-    "query": "Burundi fuel price",
-    "reason": "no fuel-price keyword in title/summary",
-    "title": "BURUNDI - AFRICA / INTERNATIONAL : 04 MAI 2010 [ Bashir Slate Carries Sudan , Angering The West ] ",
-    "url": "https://burundi-agnews.org/burundi-africa-international-04-mai-2010-bashir-slate-carries-sudan-angering-the-west/"
-  },
-  {
     "country": "Eritrea",
     "query": "Eritrea fuel price",
     "reason": "no fuel-price keyword in title/summary",
@@ -89,6 +75,34 @@
     "reason": "no fuel-price keyword in title/summary",
     "title": "Natale , idee regalo per Gaza : aprono i negozi EMERGENCY",
     "url": "https://mediterranews.org/2026/11/24/natale-idee-regalo-per-gaza-aprono-i-negozi-emergency/"
+  },
+  {
+    "country": "Mozambique",
+    "query": "Mozambique fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "Who Owns The Riches Beneath The Oceans ? - Analysis",
+    "url": "https://www.eurasiareview.com/13122026-who-owns-the-riches-beneath-the-oceans-analysis/"
+  },
+  {
+    "country": "Mozambique",
+    "query": "Mozambique fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "BURUNDI - AFRICA / INTERNATIONAL : 04 MAI 2010 [ Bashir Slate Carries Sudan , Angering The West ] ",
+    "url": "https://burundi-agnews.org/burundi-africa-international-04-mai-2010-bashir-slate-carries-sudan-angering-the-west/"
+  },
+  {
+    "country": "Mozambique",
+    "query": "Mozambique fuel prices",
+    "reason": "low-value broad domain: oilprice.com",
+    "title": "5 Energy Stocks That Can Shrug Off a December Fed Rate Hike",
+    "url": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-That-Can-Shrug-Off-a-December-Fed-Rate-Hike.html"
+  },
+  {
+    "country": "Namibia",
+    "query": "Namibia fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "BURUNDI - AFRICA / INTERNATIONAL : 04 MAI 2010 [ Bashir Slate Carries Sudan , Angering The West ] ",
+    "url": "https://burundi-agnews.org/burundi-africa-international-04-mai-2010-bashir-slate-carries-sudan-angering-the-west/"
   },
   {
     "country": "Somalia",
@@ -187,5 +201,33 @@
     "reason": "no fuel-price keyword in title/summary",
     "title": "Hunger crisis : UN warns of worsening conditions in 16 countries - Shafaqna English",
     "url": "https://en.shafaqna.com/495418/hunger-crisis-un-warns/"
+  },
+  {
+    "country": "Uganda",
+    "query": "Uganda fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "Ливни и дефицит топлива усугубили гуманитарную ситуацию в секторе Газа",
+    "url": "https://iz.ru/2212886/vladislav-petrov/livni-i-deficit-topliva-usugubili-gumanitarnuyu-situaciyu-v-eksklave"
+  },
+  {
+    "country": "Uganda",
+    "query": "Uganda fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "Op - Ed : How the Hormuz Shutdown Shock Hit Africa Economy",
+    "url": "https://maritime-executive.com/editorials/op-ed-how-africa-can-absorb-the-next-hormuz-style-shock"
+  },
+  {
+    "country": "Uganda",
+    "query": "Uganda fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "BURUNDI - AFRICA / INTERNATIONAL : 04 MAI 2010 [ Bashir Slate Carries Sudan , Angering The West ] ",
+    "url": "https://burundi-agnews.org/burundi-africa-international-04-mai-2010-bashir-slate-carries-sudan-angering-the-west/"
+  },
+  {
+    "country": "Uganda",
+    "query": "Uganda fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "Uganda : Economy Grows By 6 . 4 Percent As GDP Hits Shs250 Trillion",
+    "url": "https://allafrica.com/stories/202611250006.html"
   }
 ]
