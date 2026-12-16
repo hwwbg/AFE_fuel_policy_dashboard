@@ -1,5 +1,5 @@
 {
-  "last_refreshed_utc": "2026-12-16T03:42:44+00:00",
+  "last_refreshed_utc": "2026-12-16T18:40:22+00:00",
   "source": "GDELT DOC 2.0 API",
   "registry": "/home/runner/work/AFE_fuel_policy_dashboard/AFE_fuel_policy_dashboard/dashboard/data/afe_fuel_news_media_source_registry.json",
   "days_searched": 21,
@@ -8,36 +8,21 @@
   "new_items_found_this_run": 0,
   "existing_items_checked": 151,
   "existing_items_dropped_by_quality_filter": 0,
-  "query_errors_count": 6,
+  "query_errors_count": 3,
   "errors": [
     {
-      "country": "Botswana",
-      "query": "Botswana fuel price increase",
+      "country": "Ethiopia",
+      "query": "Ethiopia fuel prices",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "country": "Eritrea",
-      "query": "Eritrea fuel price",
+      "country": "Kenya",
+      "query": "Kenya fuel prices EPRA",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "country": "Mauritius",
-      "query": "Mauritius prix carburant",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "country": "Sao Tome and Principe",
-      "query": "Sao Tome and Principe São Tomé preço combustíveis",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "country": "Tanzania",
-      "query": "Tanzania fuel prices EWURA",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "country": "Uganda",
-      "query": "Uganda fuel prices",
+      "country": "Namibia",
+      "query": "Namibia fuel prices",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
