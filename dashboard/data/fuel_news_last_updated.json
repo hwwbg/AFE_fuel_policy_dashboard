@@ -1,5 +1,5 @@
 {
-  "last_refreshed_utc": "2026-12-15T04:39:27+00:00",
+  "last_refreshed_utc": "2026-12-16T03:42:44+00:00",
   "source": "GDELT DOC 2.0 API",
   "registry": "/home/runner/work/AFE_fuel_policy_dashboard/AFE_fuel_policy_dashboard/dashboard/data/afe_fuel_news_media_source_registry.json",
   "days_searched": 21,
@@ -8,21 +8,16 @@
   "new_items_found_this_run": 0,
   "existing_items_checked": 151,
   "existing_items_dropped_by_quality_filter": 0,
-  "query_errors_count": 8,
+  "query_errors_count": 6,
   "errors": [
     {
-      "country": "Angola",
-      "query": "Angola fuel price",
+      "country": "Botswana",
+      "query": "Botswana fuel price increase",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "country": "Ethiopia",
-      "query": "Ethiopia fuel prices",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "country": "Malawi",
-      "query": "Malawi fuel prices MERA",
+      "country": "Eritrea",
+      "query": "Eritrea fuel price",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
@@ -36,18 +31,13 @@
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "country": "Somalia",
-      "query": "Somalia fuel prices",
+      "country": "Tanzania",
+      "query": "Tanzania fuel prices EWURA",
       "error": "HTTP Error 429: Too Many Requests"
     },
     {
-      "country": "Sudan",
-      "query": "Sudan fuel prices",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "country": "Zambia",
-      "query": "Zambia fuel prices ERB",
+      "country": "Uganda",
+      "query": "Uganda fuel prices",
       "error": "HTTP Error 429: Too Many Requests"
     }
   ],
