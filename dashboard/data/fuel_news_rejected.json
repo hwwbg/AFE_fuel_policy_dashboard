@@ -1,40 +1,5 @@
 [
   {
-    "country": "Angola",
-    "query": "Angola fuel price",
-    "reason": "no fuel-price keyword in title/summary",
-    "title": "Op - Ed : How the Hormuz Shutdown Shock Hit Africa Economy",
-    "url": "https://maritime-executive.com/editorials/op-ed-how-africa-can-absorb-the-next-hormuz-style-shock"
-  },
-  {
-    "country": "Angola",
-    "query": "Angola fuel price",
-    "reason": "no fuel-price keyword in title/summary",
-    "title": "Message du président de la République sur l  état de la Nation devant le Parlement réuni en Congrès , le 28 novembre 2026 | adiac - congo . com : toute lactualité du Bassin du Congo",
-    "url": "https://www.adiac-congo.com/content/message-du-president-de-la-republique-sur-letat-de-la-nation-devant-le-parlement-reuni-en-0"
-  },
-  {
-    "country": "Angola",
-    "query": "Angola fuel price",
-    "reason": "no fuel-price keyword in title/summary",
-    "title": "BURUNDI - AFRICA / INTERNATIONAL : 04 MAI 2010 [ Bashir Slate Carries Sudan , Angering The West ] ",
-    "url": "https://burundi-agnews.org/burundi-africa-international-04-mai-2010-bashir-slate-carries-sudan-angering-the-west/"
-  },
-  {
-    "country": "Burundi",
-    "query": "Burundi fuel price",
-    "reason": "no fuel-price keyword in title/summary",
-    "title": "Message du président de la République sur l  état de la Nation devant le Parlement réuni en Congrès , le 28 novembre 2026 | adiac - congo . com : toute lactualité du Bassin du Congo",
-    "url": "https://www.adiac-congo.com/content/message-du-president-de-la-republique-sur-letat-de-la-nation-devant-le-parlement-reuni-en-0"
-  },
-  {
-    "country": "Burundi",
-    "query": "Burundi fuel price",
-    "reason": "no fuel-price keyword in title/summary",
-    "title": "BURUNDI - AFRICA / INTERNATIONAL : 04 MAI 2010 [ Bashir Slate Carries Sudan , Angering The West ] ",
-    "url": "https://burundi-agnews.org/burundi-africa-international-04-mai-2010-bashir-slate-carries-sudan-angering-the-west/"
-  },
-  {
     "country": "Eritrea",
     "query": "Eritrea fuel price",
     "reason": "no fuel-price keyword in title/summary",
@@ -44,6 +9,41 @@
   {
     "country": "Eritrea",
     "query": "Eritrea fuel price",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "BURUNDI - AFRICA / INTERNATIONAL : 04 MAI 2010 [ Bashir Slate Carries Sudan , Angering The West ] ",
+    "url": "https://burundi-agnews.org/burundi-africa-international-04-mai-2010-bashir-slate-carries-sudan-angering-the-west/"
+  },
+  {
+    "country": "Ethiopia",
+    "query": "Ethiopia fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "EDITORIAL : The Failure of COP31 : Implications for Nigeria , Africa , and COP32 in Ethiopia",
+    "url": "https://www.premiumtimesng.com/opinion/editorial/928911-editorial-the-failure-of-cop31-implications-for-nigeria-africa-and-cop32-in-ethiopia.html"
+  },
+  {
+    "country": "Ethiopia",
+    "query": "Ethiopia fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "Op - Ed : How the Hormuz Shutdown Shock Hit Africa Economy",
+    "url": "https://maritime-executive.com/editorials/op-ed-how-africa-can-absorb-the-next-hormuz-style-shock"
+  },
+  {
+    "country": "Ethiopia",
+    "query": "Ethiopia fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "COP31 climate talks collapse , leaving vulnerable nations at",
+    "url": "https://punchng.com/cop31-climate-talks-collapse-vulnerable-nations-face-uncertain-future/"
+  },
+  {
+    "country": "Ethiopia",
+    "query": "Ethiopia fuel prices",
+    "reason": "no fuel-price keyword in title/summary",
+    "title": "COP31 in Antalya : Talking big , hopeless on ground",
+    "url": "https://www.sentinelassam.com/more-news/editorial/cop31-in-antalya-talking-big-hopeless-on-ground"
+  },
+  {
+    "country": "Ethiopia",
+    "query": "Ethiopia fuel prices",
     "reason": "no fuel-price keyword in title/summary",
     "title": "BURUNDI - AFRICA / INTERNATIONAL : 04 MAI 2010 [ Bashir Slate Carries Sudan , Angering The West ] ",
     "url": "https://burundi-agnews.org/burundi-africa-international-04-mai-2010-bashir-slate-carries-sudan-angering-the-west/"
@@ -103,27 +103,6 @@
     "reason": "no fuel-price keyword in title/summary",
     "title": "Hunger crisis : UN warns of worsening conditions in 16 countries - Shafaqna English",
     "url": "https://en.shafaqna.com/495418/hunger-crisis-un-warns/"
-  },
-  {
-    "country": "South Africa",
-    "query": "South Africa fuel price petrol diesel",
-    "reason": "no fuel-price keyword in title/summary",
-    "title": "Ramokgopa warns municipal debt poses threat to electricity security",
-    "url": "https://www.jacarandafm.com/news/news/ramokgopa-warns-municipal-debt-poses-threat-to-electri/"
-  },
-  {
-    "country": "South Africa",
-    "query": "South Africa fuel price petrol diesel",
-    "reason": "no fuel-price keyword in title/summary",
-    "title": "SA recession averted but investment and jobs remain scarce",
-    "url": "https://www.businessday.co.za/economy/2026-12-02-sa-inc-bleeds-as-recession-averted-but-jobs-crisis-persists/"
-  },
-  {
-    "country": "South Africa",
-    "query": "South Africa fuel price petrol diesel",
-    "reason": "no fuel-price keyword in title/summary",
-    "title": "South Africans to Spend Record US$18 . 8bn",
-    "url": "https://www.riotimesonline.com/south-africa-record-festive-spending-2026/"
   },
   {
     "country": "South Sudan",
