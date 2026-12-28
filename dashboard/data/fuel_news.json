@@ -1,5 +1,27 @@
 [
   {
+    "id": "south-africa-2026-12-28-south-africa-diesel-users-stand-to-keep-a-pri-64c9ac6e",
+    "date": "2026-12-28",
+    "country": "South Africa",
+    "iso3": "ZAF",
+    "headline": "South Africa diesel users stand to keep a price cut that petrol drivers lose – praag . org",
+    "summary": "South Africa diesel users stand to keep a price cut that petrol drivers lose – praag . org",
+    "products": [
+      "gasoline",
+      "diesel"
+    ],
+    "change_type": "price decrease",
+    "magnitude": "Not extracted automatically",
+    "source_name": "praag.org",
+    "source_url": "https://praag.org",
+    "article_url": "https://praag.org/?p=21282",
+    "source_domain": "praag.org",
+    "policy_relevance": "Automatically retrieved from GDELT and passed stricter relevance filters. Still review before treating as verified evidence.",
+    "verified": false,
+    "retrieved_at": "2026-12-28",
+    "gdelt_query": "South Africa fuel price petrol diesel"
+  },
+  {
     "id": "namibia-2026-11-08-fuel-costs-jump-34-in-the-last-year-4469fbeb",
     "date": "2026-11-08",
     "country": "Namibia",
