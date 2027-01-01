@@ -1,5 +1,26 @@
 [
   {
+    "id": "namibia-2026-12-31-fuel-prices-to-drop-in-january-the-namibian-795f7151",
+    "date": "2026-12-31",
+    "country": "Namibia",
+    "iso3": "NAM",
+    "headline": "Fuel prices to drop in January - The Namibian",
+    "summary": "Fuel prices to drop in January - The Namibian",
+    "products": [
+      "fuel"
+    ],
+    "change_type": "price decrease",
+    "magnitude": "Not extracted automatically",
+    "source_name": "namibian.com.na",
+    "source_url": "https://namibian.com.na",
+    "article_url": "https://www.namibian.com.na/fuel-prices-to-drop-in-january/",
+    "source_domain": "namibian.com.na",
+    "policy_relevance": "Automatically retrieved from GDELT and passed stricter relevance filters. Still review before treating as verified evidence.",
+    "verified": false,
+    "retrieved_at": "2027-01-01",
+    "gdelt_query": "Namibia fuel prices"
+  },
+  {
     "id": "south-africa-2026-12-28-south-africa-diesel-users-stand-to-keep-a-pri-64c9ac6e",
     "date": "2026-12-28",
     "country": "South Africa",
